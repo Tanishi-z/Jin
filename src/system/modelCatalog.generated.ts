@@ -3,22 +3,13 @@
  * GitHub Actions の週次 cron（.github/workflows/model-catalog.yml）が ollama.com の
  * featured + 検索結果から再生成し、差分があればPRを自動作成します。
  *
- * 生成日時: 2026-11-30T12:59:29.979Z
+ * 生成日時: 2026-12-07T12:45:16.464Z
  *
  * 日本語の説明・強み分類の上書きは src/system/modelMeta.ts に書いてください。
  */
 import type { ScrapedModel } from './catalogTypes.js';
 
 export const MODEL_CATALOG: ScrapedModel[] = [
-  {
-    name: "autotrust-jev",
-    description: "AutoTrust’s decision models return choices, yes/no probabilities, and ratings for the questions you supply",
-    sizesB: [9,35],
-    sizeTags: ["9b","35b"],
-    capabilities: ["vision","decision"],
-    pulls: "89.1K",
-    cloud: false,
-  },
   {
     name: "beam",
     description: "Beam is an open model by Reflection designed to deliver strong performance for areas such as agentic tool use, coding and general reasoning with an emphasis on token efficient usage.",
@@ -34,7 +25,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [2,4,9,27],
     sizeTags: ["2b","4b","9b","27b"],
     capabilities: ["vision","tools","thinking"],
-    pulls: "238.3K",
+    pulls: "266.2K",
     cloud: false,
   },
   {
@@ -52,7 +43,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [7,13,34,70],
     sizeTags: ["7b","13b","34b","70b"],
     capabilities: [],
-    pulls: "8.6M",
+    pulls: "8.7M",
     cloud: false,
   },
   {
@@ -79,7 +70,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [111],
     sizeTags: ["111b"],
     capabilities: ["tools"],
-    pulls: "259.1K",
+    pulls: "262.8K",
     cloud: false,
   },
   {
@@ -88,16 +79,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [7],
     sizeTags: ["7b"],
     capabilities: ["tools"],
-    pulls: "367K",
-    cloud: false,
-  },
-  {
-    name: "d3",
-    description: "Turn text, structured data, and images into scored choices, yes/no answers, and ratings.",
-    sizesB: [2,4,9,27],
-    sizeTags: ["2b","4b","9b","27b"],
-    capabilities: ["vision","decision"],
-    pulls: "148.6K",
+    pulls: "371.3K",
     cloud: false,
   },
   {
@@ -124,7 +106,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [16,236],
     sizeTags: ["16b","236b"],
     capabilities: [],
-    pulls: "3.4M",
+    pulls: "3.5M",
     cloud: false,
   },
   {
@@ -133,7 +115,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [1.5,7,8,14,32,70,671],
     sizeTags: ["1.5b","7b","8b","14b","32b","70b","671b"],
     capabilities: ["tools","thinking"],
-    pulls: "95.6M",
+    pulls: "95.7M",
     cloud: false,
   },
   {
@@ -142,7 +124,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [236],
     sizeTags: ["236b"],
     capabilities: [],
-    pulls: "322K",
+    pulls: "325.8K",
     cloud: false,
   },
   {
@@ -191,12 +173,21 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     cloud: false,
   },
   {
-    name: "embeddinggemma-2",
-    description: "EmbeddingGemma 2 is a multimodal embedding model from Google built on the Gemma 4 architecture.",
-    sizesB: [0.27,0.44,0.57,0.74],
-    sizeTags: ["270m","440m","570m","740m"],
-    capabilities: ["vision","embedding","audio"],
-    pulls: "226.8K",
+    name: "ergo",
+    description: "Amazon's frontier open-weights model for software engineering and agentic workflows.",
+    sizesB: [],
+    sizeTags: [],
+    capabilities: ["tools","thinking"],
+    pulls: "",
+    cloud: true,
+  },
+  {
+    name: "flint-1.1",
+    description: "Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.",
+    sizesB: [],
+    sizeTags: [],
+    capabilities: ["tools","thinking"],
+    pulls: "12.4K",
     cloud: false,
   },
   {
@@ -205,7 +196,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [2,4,12,26,31],
     sizeTags: ["e2b","e4b","12b","26b","31b"],
     capabilities: ["vision","tools","thinking","audio"],
-    pulls: "30.1M",
+    pulls: "30.7M",
     cloud: true,
   },
   {
@@ -227,12 +218,21 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     cloud: true,
   },
   {
+    name: "glm-5.4",
+    description: "GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.",
+    sizesB: [],
+    sizeTags: [],
+    capabilities: ["vision","tools","thinking"],
+    pulls: "",
+    cloud: true,
+  },
+  {
     name: "gpt-oss",
     description: "OpenAI’s open-weight models designed for powerful reasoning, agentic tasks, and versatile developer use cases.",
     sizesB: [20,120],
     sizeTags: ["20b","120b"],
     capabilities: ["tools","thinking"],
-    pulls: "16.1M",
+    pulls: "16.3M",
     cloud: true,
   },
   {
@@ -259,7 +259,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [],
     sizeTags: [],
     capabilities: ["vision","tools","thinking"],
-    pulls: "209.9K",
+    pulls: "349.2K",
     cloud: false,
   },
   {
@@ -281,21 +281,12 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     cloud: true,
   },
   {
-    name: "kimi-k3.1-pro",
-    description: "Kimi K3.1 Pro is an open-weight, natively multimodal agentic model and our most capable 3T-class model to date, with a 1M-token context window and major gains in coding, 3D creation, financial research, and factual accuracy.",
-    sizesB: [],
-    sizeTags: [],
-    capabilities: ["vision","tools","thinking"],
-    pulls: "",
-    cloud: true,
-  },
-  {
     name: "lfm3",
     description: "LFM3-1.7B is a tri-hybrid model for local agents and specialized applications.",
     sizesB: [1.7],
     sizeTags: ["1.7b"],
     capabilities: ["tools","thinking"],
-    pulls: "135.1K",
+    pulls: "152K",
     cloud: false,
   },
   {
@@ -304,7 +295,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [1,3],
     sizeTags: ["1b","3b"],
     capabilities: ["tools"],
-    pulls: "88.7M",
+    pulls: "89.2M",
     cloud: false,
   },
   {
@@ -335,12 +326,21 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     cloud: false,
   },
   {
+    name: "medgemma2",
+    description: "Google's most advanced open model for health AI, built for real-world clinical workflows.",
+    sizesB: [4,26],
+    sizeTags: ["e4b","26b"],
+    capabilities: ["vision","tools","thinking","audio"],
+    pulls: "22.2K",
+    cloud: false,
+  },
+  {
     name: "meditron",
     description: "Open-source medical large language model adapted from Llama 2 to the medical domain.",
     sizesB: [7,70],
     sizeTags: ["7b","70b"],
     capabilities: [],
-    pulls: "950K",
+    pulls: "956.5K",
     cloud: false,
   },
   {
@@ -349,7 +349,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [9],
     sizeTags: ["9b"],
     capabilities: ["vision","tools","thinking"],
-    pulls: "175K",
+    pulls: "213.7K",
     cloud: false,
   },
   {
@@ -367,7 +367,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [128],
     sizeTags: ["128b"],
     capabilities: ["vision","tools","thinking"],
-    pulls: "450.7K",
+    pulls: "454.4K",
     cloud: false,
   },
   {
@@ -385,7 +385,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [24],
     sizeTags: ["24b"],
     capabilities: ["vision","tools"],
-    pulls: "1M",
+    pulls: "1.1M",
     cloud: false,
   },
   {
@@ -395,6 +395,15 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizeTags: ["24b"],
     capabilities: ["vision","tools"],
     pulls: "2.6M",
+    cloud: false,
+  },
+  {
+    name: "molmo3",
+    description: "Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
+    sizesB: [4,8],
+    sizeTags: ["4b","8b"],
+    capabilities: ["vision"],
+    pulls: "6,732",
     cloud: false,
   },
   {
@@ -421,7 +430,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [4],
     sizeTags: ["e4b"],
     capabilities: ["vision","tools","thinking","audio"],
-    pulls: "100.4K",
+    pulls: "115.2K",
     cloud: false,
   },
   {
@@ -430,7 +439,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [30],
     sizeTags: ["30b"],
     capabilities: ["tools","thinking"],
-    pulls: "945.6K",
+    pulls: "974K",
     cloud: false,
   },
   {
@@ -439,7 +448,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [120],
     sizeTags: ["120b"],
     capabilities: ["vision","tools","thinking"],
-    pulls: "53.4K",
+    pulls: "61.2K",
     cloud: false,
   },
   {
@@ -448,7 +457,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [30],
     sizeTags: ["30b"],
     capabilities: ["tools","thinking"],
-    pulls: "189.3K",
+    pulls: "198.6K",
     cloud: false,
   },
   {
@@ -457,7 +466,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [4],
     sizeTags: ["4b"],
     capabilities: ["tools"],
-    pulls: "756.9K",
+    pulls: "761.3K",
     cloud: false,
   },
   {
@@ -466,7 +475,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [1.5,8],
     sizeTags: ["1.5b","8b"],
     capabilities: [],
-    pulls: "712.7K",
+    pulls: "720.2K",
     cloud: false,
   },
   {
@@ -479,21 +488,12 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     cloud: false,
   },
   {
-    name: "ornith",
-    description: "A self-improving family of open-source models for agentic coding",
-    sizesB: [9,35],
-    sizeTags: ["9b","35b"],
-    capabilities: ["tools","thinking"],
-    pulls: "818.9K",
-    cloud: false,
-  },
-  {
     name: "ornith-1.5",
     description: "Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement.",
     sizesB: [9,35,122,397],
     sizeTags: ["9b","35b","122b","397b"],
     capabilities: ["vision","tools","thinking"],
-    pulls: "519.1K",
+    pulls: "571.1K",
     cloud: false,
   },
   {
@@ -511,7 +511,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [14],
     sizeTags: ["14b"],
     capabilities: [],
-    pulls: "1.7M",
+    pulls: "1.8M",
     cloud: false,
   },
   {
@@ -520,16 +520,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [],
     sizeTags: [],
     capabilities: [],
-    pulls: "181.8K",
-    cloud: false,
-  },
-  {
-    name: "pplx-decider-flash",
-    description: "pplx-decider-flash is a 4B decision model from Perplexity, built on Qwen3.5-4B",
-    sizesB: [4],
-    sizeTags: ["4b"],
-    capabilities: ["vision","decision"],
-    pulls: "67.4K",
+    pulls: "193.1K",
     cloud: false,
   },
   {
@@ -547,7 +538,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [0.5,1.5,3,7,14,32],
     sizeTags: ["0.5b","1.5b","3b","7b","14b","32b"],
     capabilities: ["tools"],
-    pulls: "24.5M",
+    pulls: "24.9M",
     cloud: false,
   },
   {
@@ -556,7 +547,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [30,480],
     sizeTags: ["30b","480b"],
     capabilities: ["tools"],
-    pulls: "11.5M",
+    pulls: "11.7M",
     cloud: false,
   },
   {
@@ -574,7 +565,16 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [27],
     sizeTags: ["27b"],
     capabilities: ["vision","tools","thinking"],
-    pulls: "7.8M",
+    pulls: "8.6M",
+    cloud: false,
+  },
+  {
+    name: "qwen4",
+    description: "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
+    sizesB: [],
+    sizeTags: [],
+    capabilities: ["vision","tools","thinking"],
+    pulls: "550.4K",
     cloud: false,
   },
   {
@@ -592,7 +592,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [65],
     sizeTags: ["65b"],
     capabilities: ["tools","thinking"],
-    pulls: "183.3K",
+    pulls: "216.9K",
     cloud: false,
   },
   {
@@ -601,7 +601,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [3],
     sizeTags: ["3b"],
     capabilities: [],
-    pulls: "286.7K",
+    pulls: "290.5K",
     cloud: false,
   },
   {
@@ -646,7 +646,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [3],
     sizeTags: ["3b"],
     capabilities: [],
-    pulls: "576.2K",
+    pulls: "581.7K",
     cloud: false,
   },
   {
@@ -655,7 +655,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [1,3,7,15],
     sizeTags: ["1b","3b","7b","15b"],
     capabilities: [],
-    pulls: "2.2M",
+    pulls: "2.3M",
     cloud: false,
   },
   {
