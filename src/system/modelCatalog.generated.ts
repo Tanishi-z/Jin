@@ -3,7 +3,7 @@
  * GitHub Actions の週次 cron（.github/workflows/model-catalog.yml）が ollama.com の
  * featured + 検索結果から再生成し、差分があればPRを自動作成します。
  *
- * 生成日時: 2026-12-21T10:08:44.476Z
+ * 生成日時: 2026-12-28T10:54:24.085Z
  *
  * 日本語の説明・強み分類の上書きは src/system/modelMeta.ts に書いてください。
  */
@@ -25,7 +25,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [2,4,9,27],
     sizeTags: ["2b","4b","9b","27b"],
     capabilities: ["vision","tools","thinking"],
-    pulls: "318.8K",
+    pulls: "356.6K",
     cloud: false,
   },
   {
@@ -43,7 +43,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [2,7],
     sizeTags: ["2b","7b"],
     capabilities: [],
-    pulls: "3.4M",
+    pulls: "3.5M",
     cloud: false,
   },
   {
@@ -52,7 +52,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [7,13,34,70],
     sizeTags: ["7b","13b","34b","70b"],
     capabilities: [],
-    pulls: "8.9M",
+    pulls: "9M",
     cloud: false,
   },
   {
@@ -79,7 +79,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [111],
     sizeTags: ["111b"],
     capabilities: ["tools"],
-    pulls: "269.9K",
+    pulls: "274K",
     cloud: false,
   },
   {
@@ -88,7 +88,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [7],
     sizeTags: ["7b"],
     capabilities: ["tools"],
-    pulls: "381.4K",
+    pulls: "387.7K",
     cloud: false,
   },
   {
@@ -115,7 +115,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [16,236],
     sizeTags: ["16b","236b"],
     capabilities: [],
-    pulls: "3.5M",
+    pulls: "3.6M",
     cloud: false,
   },
   {
@@ -124,7 +124,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [1.5,7,8,14,32,70,671],
     sizeTags: ["1.5b","7b","8b","14b","32b","70b","671b"],
     capabilities: ["tools","thinking"],
-    pulls: "96.1M",
+    pulls: "96.3M",
     cloud: false,
   },
   {
@@ -133,7 +133,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [236],
     sizeTags: ["236b"],
     capabilities: [],
-    pulls: "333.2K",
+    pulls: "337.2K",
     cloud: false,
   },
   {
@@ -160,7 +160,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [24],
     sizeTags: ["24b"],
     capabilities: ["vision","tools"],
-    pulls: "3M",
+    pulls: "3.1M",
     cloud: false,
   },
   {
@@ -187,7 +187,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [0.74],
     sizeTags: ["740m"],
     capabilities: ["vision","embedding","audio"],
-    pulls: "9,609",
+    pulls: "26.1K",
     cloud: false,
   },
   {
@@ -205,7 +205,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [],
     sizeTags: [],
     capabilities: ["tools","thinking"],
-    pulls: "45.1K",
+    pulls: "66K",
     cloud: false,
   },
   {
@@ -214,7 +214,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [2,4,12,26,31],
     sizeTags: ["e2b","e4b","12b","26b","31b"],
     capabilities: ["vision","tools","thinking","audio"],
-    pulls: "31.8M",
+    pulls: "32.5M",
     cloud: true,
   },
   {
@@ -250,7 +250,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [20,120],
     sizeTags: ["20b","120b"],
     capabilities: ["tools","thinking"],
-    pulls: "16.7M",
+    pulls: "17.1M",
     cloud: true,
   },
   {
@@ -268,7 +268,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [],
     sizeTags: [],
     capabilities: ["vision","tools","thinking"],
-    pulls: "599.9K",
+    pulls: "675.1K",
     cloud: false,
   },
   {
@@ -295,7 +295,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [1,3],
     sizeTags: ["1b","3b"],
     capabilities: ["tools"],
-    pulls: "90.1M",
+    pulls: "90.6M",
     cloud: false,
   },
   {
@@ -331,7 +331,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [4,26],
     sizeTags: ["e4b","26b"],
     capabilities: ["vision","tools","thinking","audio"],
-    pulls: "80.9K",
+    pulls: "112.6K",
     cloud: false,
   },
   {
@@ -340,7 +340,16 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [7,70],
     sizeTags: ["7b","70b"],
     capabilities: [],
-    pulls: "992.1K",
+    pulls: "1M",
+    cloud: false,
+  },
+  {
+    name: "mimo-v2.6",
+    description: "MiMo-V2.6-Distill-Qwen-9B is Xiaomi MiMo’s 9B model for code and agent workflows",
+    sizesB: [9],
+    sizeTags: ["9b"],
+    capabilities: ["vision","tools","thinking"],
+    pulls: "310.6K",
     cloud: false,
   },
   {
@@ -349,7 +358,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [],
     sizeTags: [],
     capabilities: ["tools","thinking"],
-    pulls: "4,402",
+    pulls: "24.7K",
     cloud: false,
   },
   {
@@ -358,7 +367,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [],
     sizeTags: [],
     capabilities: ["tools","thinking"],
-    pulls: "10.4K",
+    pulls: "81.6K",
     cloud: false,
   },
   {
@@ -376,7 +385,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [128],
     sizeTags: ["128b"],
     capabilities: ["vision","tools","thinking"],
-    pulls: "464K",
+    pulls: "469.5K",
     cloud: false,
   },
   {
@@ -403,7 +412,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [24],
     sizeTags: ["24b"],
     capabilities: ["vision","tools"],
-    pulls: "2.6M",
+    pulls: "2.7M",
     cloud: false,
   },
   {
@@ -412,7 +421,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [4,8],
     sizeTags: ["4b","8b"],
     capabilities: ["vision"],
-    pulls: "132.1K",
+    pulls: "148.1K",
     cloud: false,
   },
   {
@@ -421,7 +430,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [2,4,9,27],
     sizeTags: ["2b","4b","9b","27b"],
     capabilities: ["vision"],
-    pulls: "14.2K",
+    pulls: "42.5K",
     cloud: false,
   },
   {
@@ -430,7 +439,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [1.8],
     sizeTags: ["1.8b"],
     capabilities: ["vision"],
-    pulls: "2.4M",
+    pulls: "2.5M",
     cloud: false,
   },
   {
@@ -439,7 +448,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [30],
     sizeTags: ["30b"],
     capabilities: ["vision","tools","thinking"],
-    pulls: "56.8K",
+    pulls: "218.6K",
     cloud: false,
   },
   {
@@ -457,7 +466,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [2,4],
     sizeTags: ["e2b","e4b"],
     capabilities: ["vision","tools","thinking","audio"],
-    pulls: "162.7K",
+    pulls: "195.2K",
     cloud: false,
   },
   {
@@ -466,7 +475,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [8],
     sizeTags: ["8b"],
     capabilities: ["decision"],
-    pulls: "35.1K",
+    pulls: "51.4K",
     cloud: false,
   },
   {
@@ -475,7 +484,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [30],
     sizeTags: ["30b"],
     capabilities: ["tools","thinking"],
-    pulls: "1M",
+    pulls: "1.1M",
     cloud: false,
   },
   {
@@ -484,8 +493,8 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [120],
     sizeTags: ["120b"],
     capabilities: ["vision","tools","thinking"],
-    pulls: "84K",
-    cloud: false,
+    pulls: "103.2K",
+    cloud: true,
   },
   {
     name: "nemotron-cascade-2",
@@ -493,7 +502,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [30],
     sizeTags: ["30b"],
     capabilities: ["tools","thinking"],
-    pulls: "220.9K",
+    pulls: "233.9K",
     cloud: false,
   },
   {
@@ -502,7 +511,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [4],
     sizeTags: ["4b"],
     capabilities: ["tools"],
-    pulls: "770.7K",
+    pulls: "775.6K",
     cloud: false,
   },
   {
@@ -511,7 +520,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [1.5,8],
     sizeTags: ["1.5b","8b"],
     capabilities: [],
-    pulls: "727.6K",
+    pulls: "731.4K",
     cloud: false,
   },
   {
@@ -547,7 +556,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [1.5,7,72],
     sizeTags: ["1.5b","7b","72b"],
     capabilities: [],
-    pulls: "1.2M",
+    pulls: "1.3M",
     cloud: false,
   },
   {
@@ -556,7 +565,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [0.5,1.5,3,7,14,32],
     sizeTags: ["0.5b","1.5b","3b","7b","14b","32b"],
     capabilities: ["tools"],
-    pulls: "25.5M",
+    pulls: "25.8M",
     cloud: false,
   },
   {
@@ -565,7 +574,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [30,480],
     sizeTags: ["30b","480b"],
     capabilities: ["tools"],
-    pulls: "12.2M",
+    pulls: "12.5M",
     cloud: false,
   },
   {
@@ -574,7 +583,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [],
     sizeTags: [],
     capabilities: ["tools"],
-    pulls: "2.3M",
+    pulls: "2.4M",
     cloud: false,
   },
   {
@@ -583,7 +592,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [27],
     sizeTags: ["27b"],
     capabilities: ["vision","tools","thinking"],
-    pulls: "9.3M",
+    pulls: "9.8M",
     cloud: false,
   },
   {
@@ -592,7 +601,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [],
     sizeTags: [],
     capabilities: ["vision","tools","thinking"],
-    pulls: "1.9M",
+    pulls: "2.4M",
     cloud: false,
   },
   {
@@ -605,21 +614,12 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     cloud: false,
   },
   {
-    name: "ripple-preview",
-    description: "65B dense model built for agentic coding, with up to 1M tokens of context.",
-    sizesB: [65],
-    sizeTags: ["65b"],
-    capabilities: ["tools","thinking"],
-    pulls: "240.7K",
-    cloud: false,
-  },
-  {
     name: "smallthinker",
     description: "A new small reasoning model fine-tuned from the Qwen 2.5 3B Instruct model.",
     sizesB: [3],
     sizeTags: ["3b"],
     capabilities: [],
-    pulls: "294.5K",
+    pulls: "296.4K",
     cloud: false,
   },
   {
@@ -628,7 +628,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [0.135,0.36,1.7],
     sizeTags: ["135m","360m","1.7b"],
     capabilities: [],
-    pulls: "2.7M",
+    pulls: "2.8M",
     cloud: false,
   },
   {
@@ -637,7 +637,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [7,15],
     sizeTags: ["7b","15b"],
     capabilities: [],
-    pulls: "2.6M",
+    pulls: "2.7M",
     cloud: false,
   },
   {
@@ -646,7 +646,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [7,13,70],
     sizeTags: ["7b","13b","70b"],
     capabilities: [],
-    pulls: "1M",
+    pulls: "1.1M",
     cloud: false,
   },
   {
@@ -664,7 +664,7 @@ export const MODEL_CATALOG: ScrapedModel[] = [
     sizesB: [3],
     sizeTags: ["3b"],
     capabilities: [],
-    pulls: "589.3K",
+    pulls: "592.8K",
     cloud: false,
   },
   {
